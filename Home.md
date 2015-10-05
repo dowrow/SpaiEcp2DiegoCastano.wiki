@@ -4,3 +4,4 @@
 3. Hacer los commits necesarios para resolver el ticket.
 4. Ejecutar las pruebas unitarias manualmente o con el script Test.bat
 5. Si no hay fallos, activar la rama develop y hacer un merge de la rama Feature.0X
+6. Cerrar ticket en Github.
