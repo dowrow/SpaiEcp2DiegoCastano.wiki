@@ -1,3 +1,4 @@
+# Pasos para resolver un ticket
 1. Clonar el repositorio.
 2. Crear y activar una nueva rama a partir de develop llamada Feature.0X.
 3. Hacer los commits necesarios para resolver el ticket.
